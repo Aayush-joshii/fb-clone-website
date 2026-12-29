@@ -1,7 +1,7 @@
 
 # fb-clone-website
 
-A clone of the Facebook website built as a hands-on practice project while following a Git and GitHub tutorial.
+A clone of the Facebook website built as a hands-on practice project while following a Git and GitHub tutorial. this file is just made for the practice purpose 
 
 ## About This Project
 The main goal of this project is to practice front-end development alongside essential version control workflows. It mimics the core layout and design of Facebook while serving as a sandbox for learning Git commands like cloning, staging, committing, branching, and pushing to a remote repository.
